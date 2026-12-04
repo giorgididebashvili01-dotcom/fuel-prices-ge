@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T02:44:11.622Z",
+  "updated": "2026-12-04T04:36:32.438Z",
   "errors": [],
   "companies": [
     {
@@ -192,22 +192,22 @@
       "prices": [
         {
           "name": "Super Ecto",
-          "price": 4.58,
+          "price": 4.48,
           "category": "super"
         },
         {
           "name": "Premium Avangard",
-          "price": 4.27,
+          "price": 4.12,
           "category": "premium"
         },
         {
           "name": "Euro Regular",
-          "price": 3.97,
+          "price": 3.87,
           "category": "regular"
         },
         {
           "name": "Euro Diesel",
-          "price": 4.85,
+          "price": 4.8,
           "category": "diesel"
         }
       ]
