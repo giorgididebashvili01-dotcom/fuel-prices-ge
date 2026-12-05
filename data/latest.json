@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:07:10.847Z",
+  "updated": "2026-12-05T18:13:17.868Z",
   "errors": [],
   "companies": [
     {
@@ -155,7 +155,7 @@
         },
         {
           "name": "ნანო პრემიუმი",
-          "price": 4.2,
+          "price": 4.17,
           "category": "premium"
         },
         {
@@ -165,12 +165,12 @@
         },
         {
           "name": "ევრო 5 დიზელი",
-          "price": 4.85,
+          "price": 4.8,
           "category": "diesel"
         },
         {
           "name": "ნანო ევრო 5 დიზელი",
-          "price": 4.9,
+          "price": 4.85,
           "category": "diesel"
         },
         {
