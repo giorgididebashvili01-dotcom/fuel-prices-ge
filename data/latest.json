@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:52:40.875Z",
+  "updated": "2026-12-19T00:43:51.948Z",
   "errors": [],
   "companies": [
     {
@@ -41,32 +41,32 @@
       "prices": [
         {
           "name": "Eko Super",
-          "price": 4.53,
+          "price": 4.49,
           "category": "super"
         },
         {
           "name": "Eko Premium",
-          "price": 4.19,
+          "price": 4.12,
           "category": "premium"
         },
         {
           "name": "Eko Diesel",
-          "price": 4.89,
+          "price": 4.85,
           "category": "diesel"
         },
         {
           "name": "Euro Diesel",
-          "price": 4.84,
+          "price": 4.8,
           "category": "diesel"
         },
         {
           "name": "Euro Regular",
-          "price": 3.93,
+          "price": 3.89,
           "category": "regular"
         },
         {
           "name": "Diesel Energy",
-          "price": 4.82,
+          "price": 4.78,
           "category": "diesel"
         },
         {
