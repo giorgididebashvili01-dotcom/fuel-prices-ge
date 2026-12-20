@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-19T21:31:02.841Z",
-  "errors": [],
+  "updated": "2026-12-20T05:24:02.495Z",
+  "errors": [
+    "SOCAR: terminated"
+  ],
   "companies": [
     {
       "id": "gulf",
