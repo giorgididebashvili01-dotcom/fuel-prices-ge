@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:24:45.895Z",
+  "updated": "2026-12-26T10:22:49.687Z",
   "errors": [],
   "companies": [
     {
@@ -123,22 +123,22 @@
         },
         {
           "name": "efix ევრო დიზელი",
-          "price": 4.94,
+          "price": 4.78,
           "category": "diesel"
         },
         {
           "name": "- efix ევრო დიზელი (თვითმომსახურების სადგურებზე)",
-          "price": 4.84,
+          "price": 4.68,
           "category": "diesel"
         },
         {
           "name": "ევრო დიზელი",
-          "price": 4.89,
+          "price": 4.68,
           "category": "diesel"
         },
         {
           "name": "- ევრო დიზელი (თვითმომსახურების სადგურებზე)",
-          "price": 4.79,
+          "price": 4.58,
           "category": "diesel"
         }
       ]
@@ -155,7 +155,7 @@
         },
         {
           "name": "ნანო პრემიუმი",
-          "price": 4.12,
+          "price": 4.07,
           "category": "premium"
         },
         {
@@ -165,12 +165,12 @@
         },
         {
           "name": "ევრო 5 დიზელი",
-          "price": 4.75,
+          "price": 4.65,
           "category": "diesel"
         },
         {
           "name": "ნანო ევრო 5 დიზელი",
-          "price": 4.8,
+          "price": 4.7,
           "category": "diesel"
         },
         {
