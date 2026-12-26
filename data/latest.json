@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T18:52:40.778Z",
+  "updated": "2026-12-26T01:24:45.895Z",
   "errors": [],
   "companies": [
     {
@@ -51,12 +51,12 @@
         },
         {
           "name": "Eko Diesel",
-          "price": 4.85,
+          "price": 4.75,
           "category": "diesel"
         },
         {
           "name": "Euro Diesel",
-          "price": 4.8,
+          "price": 4.7,
           "category": "diesel"
         },
         {
@@ -66,7 +66,7 @@
         },
         {
           "name": "Diesel Energy",
-          "price": 4.78,
+          "price": 4.68,
           "category": "diesel"
         },
         {
