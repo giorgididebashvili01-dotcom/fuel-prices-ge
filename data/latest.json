@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:47:41.835Z",
+  "updated": "2026-12-29T07:28:02.446Z",
   "errors": [],
   "companies": [
     {
@@ -175,7 +175,7 @@
         },
         {
           "name": "თხევადი აირი",
-          "price": 2.09,
+          "price": 1.75,
           "category": "gas"
         },
         {
@@ -197,17 +197,17 @@
         },
         {
           "name": "Premium Avangard",
-          "price": 4.12,
+          "price": 4.02,
           "category": "premium"
         },
         {
           "name": "Euro Regular",
-          "price": 3.87,
+          "price": 3.77,
           "category": "regular"
         },
         {
           "name": "Euro Diesel",
-          "price": 4.8,
+          "price": 4.68,
           "category": "diesel"
         }
       ]
