@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:53:59.084Z",
+  "updated": "2026-12-30T20:30:41.191Z",
   "errors": [],
   "companies": [
     {
@@ -71,7 +71,7 @@
         },
         {
           "name": "Wissol Gas",
-          "price": 1.64,
+          "price": 2.09,
           "category": "gas"
         },
         {
