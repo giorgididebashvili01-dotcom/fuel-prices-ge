@@ -1,8 +1,6 @@
 {
-  "updated": "2027-01-02T06:52:06.159Z",
-  "errors": [
-    "Gulf: https://web.archive.org/web/2/https://gulf.ge/ge/fuel_prices -> HTTP 429"
-  ],
+  "updated": "2027-01-02T16:27:35.467Z",
+  "errors": [],
   "companies": [
     {
       "id": "gulf",
@@ -11,27 +9,27 @@
       "prices": [
         {
           "name": "G-Force სუპერი",
-          "price": 4.49,
+          "price": 4.37,
           "category": "super"
         },
         {
           "name": "G-Force პრემიუმი",
-          "price": 4.09,
+          "price": 3.97,
           "category": "premium"
         },
         {
           "name": "G-Force ევრო რეგულარი",
-          "price": 3.89,
+          "price": 3.77,
           "category": "regular"
         },
         {
           "name": "G-Force ევრო დიზელი",
-          "price": 4.69,
+          "price": 4.57,
           "category": "diesel"
         },
         {
           "name": "ევრო დიზელი",
-          "price": 4.59,
+          "price": 4.47,
           "category": "diesel"
         }
       ]
