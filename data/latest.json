@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-01T23:55:05.811Z",
+  "updated": "2027-01-02T06:52:06.159Z",
   "errors": [
-    "Gulf: fetch failed"
+    "Gulf: https://web.archive.org/web/2/https://gulf.ge/ge/fuel_prices -> HTTP 429"
   ],
   "companies": [
     {
